@@ -1,0 +1,57 @@
+{
+  "name": "AI Video: single clips, loops and three-shot storyboards",
+  "note": "Every character is a fictional adult (25+). No school settings, school uniforms or childlike looks, and no real, identifiable people.",
+  "fixed": {
+    "character": "a mature adult woman (25+)"
+  },
+  "templates": {
+    "clip": "{camera} of {character} wearing {outfit}, {place}, {action}, ends looking at the camera, {light}",
+    "loop": "Seamless loop, static shot of {character} wearing {outfit}, {place}, {ambient}, {light}",
+    "storyboard": "Shot 1: wide static shot, {character} wearing {outfit}, {place}, {light}. Shot 2: medium shot, same outfit and light, {action}. Shot 3: close-up, same outfit and light, {ambient}."
+  },
+  "slots": {
+    "camera": [
+      "Static medium shot",
+      "Slow push-in",
+      "Gentle handheld shot",
+      "Static full-body shot"
+    ],
+    "outfit": [
+      "a belted crimson trench coat",
+      "a black evening dress",
+      "a silver jacket and dark trousers",
+      "a cream knitted sweater",
+      "a tailored navy suit"
+    ],
+    "place": [
+      "on a wet neon street",
+      "in a hotel lobby at night",
+      "on a windy rooftop",
+      "in an old cinema foyer",
+      "by a train window"
+    ],
+    "action": [
+      "she slowly turns and smiles",
+      "she lowers her sunglasses",
+      "she closes an umbrella",
+      "she looks up from a letter",
+      "she walks three steps closer"
+    ],
+    "ambient": [
+      "hair moving in the wind",
+      "rain running down the glass behind her",
+      "neon reflections flickering",
+      "steam rising from a cup",
+      "dust floating in the light"
+    ],
+    "light": [
+      "soft window light",
+      "golden hour light",
+      "moonlight",
+      "rim light from neon signs",
+      "warm candlelight",
+      "dramatic spotlight",
+      "neon pink rim light"
+    ]
+  }
+}
